@@ -1,0 +1,8 @@
+{
+  "name": "vercel-labs-skills",
+  "description": "Vercel Labs skills, synced from upstream",
+  "owner": { "name": "Carel Smit" },
+  "plugins": [
+    { "name": "find-skills", "description": "Vercel's find-skills skill", "source": "./" }
+  ]
+}
